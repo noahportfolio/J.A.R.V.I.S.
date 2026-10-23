@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>J.A.R.V.I.S</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="app"><div id="stage"></div></div>
+<div id="out" role="status" aria-live="polite"></div>
+<div id="bar">
+<input id="q" placeholder="Fale com o JARVIS..." autocomplete="off" maxlength="200" aria-label="Mensagem para o JARVIS">
+<button id="go" type="button">Enviar</button>
+<button id="mic" type="button" aria-label="Falar">Voz</button>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
